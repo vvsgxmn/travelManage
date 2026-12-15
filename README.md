@@ -1,25 +1,29 @@
 # 基于SpringBoot+Vue的旅游网站管理系统
 
-![Spring Boot](https://img.shields.io/badge/-Spring%20Boot-6DB33F?style=flat-square&logo=spring-boot&logoColor=white) ![Vue3](https://img.shields.io/badge/-Vue3-grey?style=flat-square) ![ElementPlus](https://img.shields.io/badge/-ElementPlus-grey?style=flat-square) ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) 
+![Spring Boot](https://img.shields.io/badge/-Spring%20Boot-6DB33F?style=flat-square&logo=spring-boot&logoColor=white) ![Vue3](https://img.shields.io/badge/-Vue3-grey?style=flat-square) ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![MyBatis](https://img.shields.io/badge/-MyBatis-000000?style=flat-square&logo=mybatis&logoColor=white) 
 
 ## 项目介绍
 
-这是一套完整的旅游网站管理系统，包含用户端和管理后台两个界面，支持旅游攻略浏览与发布、旅游路线和商品团购、在线下单、游记分享与收藏、会员等级体系、AI智能推荐等功能，适合作为毕业设计或课程设计参考项目。
+本系统是一款融合智能行程推荐与国风视觉体验的旅游网站综合服务平台，针对传统旅游平台路线商品分散、攻略游记互动不足以及个性化出行规划耗时等痛点，将旅游攻略浏览、团购路线与商品下单、游记分享审核、会员专属折扣及 AI 智能推荐整合于统一工程中，构建“攻略种草—智能规划—团购下单—游记沉淀”的完整业务闭环。
 
-## 功能模块
+系统采用 Spring Boot + Vue3 + TypeScript 前后端分离架构，支持普通用户、会员用户与管理员三类角色协同使用并实现登录自动分流；内置团购订单状态管理、会员权益与定制服务校验、游记发布审核流转及 AI 推荐日志留存等核心规则，适合作为毕业设计、课程设计与智慧文旅平台开发参考。
 
-- **旅游攻略**：用户可以浏览、搜索各目的地攻略，支持按标签筛选，攻略详情页支持点赞、评论、收藏
-- **旅游团购**：展示精品旅游路线和旅游商品，支持在线下单购买
-- **游记分享**：用户可以发布自己的旅行游记，支持富文本编辑器，管理员进行审核管理
-- **会员体系**：支持普通用户和会员用户，会员享有专属优惠、定制服务等权益
-- **AI智能推荐**：接入阿里通义千问大模型，根据用户偏好智能推荐旅游目的地和攻略
-- **问题反馈**：用户可提交问题反馈，管理员在后台统一处理回复
-- **管理后台**：包含数据仪表盘、公告管理、用户管理、管理员管理、攻略管理、路线管理、商品管理、游记管理、反馈管理等完整后台功能
+## 主要功能模块
+
+- **多角色登录与用户体系**：支持普通用户、会员用户与管理员统一入口登录并按角色自动路由分流，后台提供用户账号管理、管理员维护及密码修改功能
+- **门户首页与公告展示**：提供国风界面导航、轮播大图推荐、最新系统公告滚动展示以及热门攻略、精品路线与团购商品的一站式聚合浏览
+- **旅游攻略与互动收藏**：支持目的地攻略检索与标签筛选，详情页提供点赞、评论及收藏交互，用户可在个人中心集中管理已收藏的攻略内容
+- **旅游路线与团购下单**：涵盖精品旅游路线与旅游商品的上下架管理及团购展示，支持用户在线下单购买并在我的订单中追踪订单状态变化
+- **游记创作与审核发布**：支持用户在线编写、发布与管理个人旅行游记，管理员可在后台对用户提交的游记内容进行统一审核与上下架治理
+- **会员权益与定制服务**：构建会员等级中心，提供会员专属折扣商品购买、会员权益查看以及面向会员的个性化定制旅游服务申请功能
+- **AI 智能行程推荐**：接入大模型接口并记录推荐日志，根据会员或用户的出行偏好与预算条件自动生成专属旅行推荐方案供参考选用
+- **意见反馈与公告运营**：用户可通过前台提交系统意见反馈，管理员在后台统一查看并回复反馈信息，同时支持系统公告的发布与编辑维护
+- **管理后台数据看板**：提供后台运营首页概览，集成用户规模、订单统计、攻略与商品数据汇总展示，辅助管理员高效掌握平台日常运营动态
 
 ## 技术架构
 
-- **后端**：Spring Boot 2.6.13 + MyBatis-Plus 3.5.3.1 + Knife4j 3.0 + Hutool 5.8
-- **前端**：Vue 3.5 + Element Plus 2.13 + Vite 8 + Pinia 3 + Vue Router 4 + WangEditor 5
+- **后端**：Spring Boot 2.6.13 + MyBatis-Plus + Knife4j + Hutool + Lombok
+- **前端**：Vue 3.5 + TypeScript + Vue Router + Pinia + Element Plus + Vite
 - **数据库**：MySQL 8.0
 
 <!-- screenshots-start -->
@@ -41,13 +45,15 @@
 
 <img src="https://fanhua-yingcai.oss-cn-shanghai.aliyuncs.com/AutoUpload/screenshots/travelmanage/08-%E7%94%A8%E6%88%B7%E7%AE%A1%E7%90%86.png" alt="08-用户管理" width="600" />
 
-<img src="https://fanhua-yingcai.oss-cn-shanghai.aliyuncs.com/AutoUpload/screenshots/travelmanage/UML%E5%9B%BE%E5%88%97%E8%A1%A8.png" alt="UML图列表" width="600" />
-
 <img src="https://fanhua-yingcai.oss-cn-shanghai.aliyuncs.com/AutoUpload/screenshots/travelmanage/%E8%AE%BA%E6%96%87%E5%9B%BE1.png" alt="论文图1" width="600" />
 
 <img src="https://fanhua-yingcai.oss-cn-shanghai.aliyuncs.com/AutoUpload/screenshots/travelmanage/%E8%AE%BA%E6%96%87%E5%9B%BE2.png" alt="论文图2" width="600" />
 
+<img src="https://fanhua-yingcai.oss-cn-shanghai.aliyuncs.com/AutoUpload/screenshots/travelmanage/UML%E5%9B%BE%E5%88%97%E8%A1%A8.png" alt="UML图列表" width="600" />
+
 <!-- screenshots-end -->
+
+---
 
 ## 接毕业设计和论文
 
